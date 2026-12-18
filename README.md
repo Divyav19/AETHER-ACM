@@ -1,394 +1,311 @@
-<div align="center">
+# 🛰️ AETHER — Autonomous Constellation Manager
 
-![AETHER ACM Banner](./docs/banner.png)
+\<p align="center">   \<img src="./docs/banner.png" alt="AETHER — Autonomous Constellation Manager" width="100%"> \</p>
 
-# AETHER — Autonomous Constellation Manager
+\<h3 align="center">   Intelligent Orbital Intelligence. Autonomous Collision Avoidance. Safer Space Operations. \</h3>
 
-**Real-time orbital simulation platform with AI-driven collision avoidance**
+\<p align="center">   A real-time spacecraft operations platform that transforms orbital data into actionable intelligence through physics-based simulation, predictive collision detection, and autonomous maneuver planning. \</p>
 
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Vercel-black?style=for-the-badge&logo=vercel)](https://frontend-silk-one-18fssednq0.vercel.app)
-[![Backend API](https://img.shields.io/badge/⚡_Backend_API-Render-46E3B7?style=for-the-badge&logo=render)](https://aether-acm-backend.onrender.com/docs)
-[![GitHub](https://img.shields.io/badge/GitHub-Divyav19%2FnasaIITD-181717?style=for-the-badge&logo=github)](https://github.com/Divyav19/nasaIITD)
+\<p align="center">   \<a href="[https://frontend-silk-one-18fssednq0.vercel.app](https://frontend-silk-one-18fssednq0.vercel.app)">     \<img src="[https://img.shields.io/badge/🚀\_LIVE_DEMO-Explore_AETHER-111827?style=for-the-badge](https://img.shields.io/badge/🚀_LIVE_DEMO-Explore_AETHER-111827?style=for-the-badge)" alt="Live Demo">   \</a>   \<a href="[https://aether-acm-backend.onrender.com/docs](https://aether-acm-backend.onrender.com/docs)">     \<img src="[https://img.shields.io/badge/⚡\_API_DOCS-Backend_API-009688?style=for-the-badge](https://img.shields.io/badge/⚡_API_DOCS-Backend_API-009688?style=for-the-badge)" alt="Backend API">   \</a>   \<a href="[https://github.com/Divyav19/nasaIITD](https://github.com/Divyav19/nasaIITD)">     \<img src="[https://img.shields.io/badge/GITHUB-Source_Code-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GITHUB-Source_Code-181717?style=for-the-badge\&logo=github)" alt="GitHub">   \</a> \</p>
 
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-009688?style=flat-square&logo=fastapi)](https://fastapi.tiangolo.com)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react)](https://react.dev)
-[![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite)](https://vitejs.dev)
-[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python)](https://python.org)
-[![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=flat-square&logo=docker)](https://docker.com)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-
-</div>
+\<p align="center">   \<img src="[https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react](https://img.shields.io/badge/React-19-61DAFB?style=flat-square\&logo=react)" alt="React">   \<img src="[https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square&logo=python](https://img.shields.io/badge/Python-3.11+-3776AB?style=flat-square\&logo=python)" alt="Python">   \<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?style=flat-square&logo=fastapi](https://img.shields.io/badge/FastAPI-Backend-009688?style=flat-square\&logo=fastapi)" alt="FastAPI">   \<img src="[https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square\&logo=vite)" alt="Vite">   \<img src="[https://img.shields.io/badge/Docker-Ready-2496ED?style=flat-square&logo=docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=flat-square\&logo=docker)" alt="Docker">   \<img src="[https://img.shields.io/badge/License-MIT-green?style=flat-square](https://img.shields.io/badge/License-MIT-green?style=flat-square)" alt="MIT License"> \</p>
 
 ---
 
-## 🌍 Live Demo
+## 🌍 Experience AETHER
 
-> **🔗 [https://frontend-silk-one-18fssednq0.vercel.app](https://frontend-silk-one-18fssednq0.vercel.app)**
->
-> **⚡ Backend API Docs: [https://aether-acm-backend.onrender.com/docs](https://aether-acm-backend.onrender.com/docs)**
+| Platform            | Access                                                                    |
+| ------------------- | ------------------------------------------------------------------------- |
+| 🚀 Live Application | [Launch AETHER](https://frontend-silk-one-18fssednq0.vercel.app)          |
+| ⚡ Backend API       | [Explore API Documentation](https://aether-acm-backend.onrender.com/docs) |
+| 💻 Source Code      | [GitHub Repository](https://github.com/Divyav19/nasaIITD)                 |
 
-The frontend is deployed on **Vercel** and the backend API on **Render** (free tier — first load may take ~30s to wake up).
+**Deployment:** Frontend hosted on Vercel and backend hosted on Render.
 
----
-
-## 🛰️ What is AETHER?
-
-AETHER is a full-stack **Autonomous Constellation Manager (ACM)** — a real-time orbital simulation platform built for mission operations. It ingests live TLE data, runs high-fidelity physics propagation, detects collision threats, and autonomously schedules evasion maneuvers.
-
-This is not a simple visualization tool. AETHER is an end-to-end spacecraft operations platform:
-
-| Capability | Details |
-|---|---|
-| **Real TLE Ingestion** | Live data from CelesTrak — Iridium, NOAA, Cosmos-2251 debris, ISS |
-| **J2-Perturbed RK4** | 4th-order Runge-Kutta integration with Earth oblateness perturbation |
-| **KD-Tree Conjunction Detection** | Sub-O(N²) spatial screening of 2000+ debris objects |
-| **Autonomous Evasion** | Auto-schedules Tsiolkovsky-optimal burns and recovery maneuvers |
-| **WebSocket Push Stream** | Sub-second live updates to the dashboard |
-| **Explainable AI Insights** | TCA prediction, multi-strategy scoring, anti-gravity phasing |
-| **Fleet Heatmap** | Thermal risk visualization across the entire constellation |
+*Note: The backend uses Render's free tier. Its first request after inactivity may take approximately 30 seconds while the service starts.*
 
 ---
 
-## 🏗️ Architecture
+## 🌌 1. What is AETHER?
 
-![Architecture Diagram](./docs/architecture.png)
+Space is becoming increasingly crowded.
 
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                        AETHER ACM Stack                         │
-├──────────────────┬──────────────────────┬───────────────────────┤
-│  React + Vite    │    FastAPI Backend    │    Data Sources       │
-│  (Frontend)      │    (Python 3.11)     │    (CelesTrak)        │
-│                  │                      │                       │
-│  Ground Track    │  Simulation Engine   │  Iridium TLEs         │
-│  Bullseye CDM    │  Physics (RK4 + J2)  │  NOAA Satellites      │
-│  Fleet Heatmap   │  KD-Tree Detector    │  Cosmos-2251 Debris   │
-│  ΔV Cost Chart   │  Maneuver Scheduler  │  ISS / Stations       │
-│  AI Insight      │  WebSocket Stream    │  Local Cache Fallback │
-│  Multi-Sim View  │  REST API (FastAPI)  │                       │
-└──────────────────┴──────────────────────┴───────────────────────┘
-         ↕ VITE_API_BASE             ↕ ws://backend/api/ws/snapshot
-    (HTTP REST + WebSocket)      (Push stream, 1Hz, auto-reconnect)
-```
+Thousands of active satellites, inactive spacecraft, and millions of pieces of orbital debris continuously travel around Earth. As the number of objects in orbit increases, so does the complexity of maintaining safe spacecraft operations.
 
----
+Even a small collision in orbit can create additional debris, potentially threatening other spacecraft and increasing the difficulty of future space missions.
 
-## ✨ Features Breakdown
+Traditional monitoring systems primarily focus on tracking objects and identifying potential risks. However, identifying a threat is only one part of the problem. Mission operators also need to understand the risk, evaluate possible responses, and determine how to execute a safe maneuver.
 
-### 🗺️ Ground Track Map (Mercator)
-- Real-time satellite positions on an interactive world map
-- 90-minute past trail + projected future track
-- Color-coded by satellite status: NOMINAL / EVASION / RECOVERY / GRAVEYARD
-- Debris field overlay with CDM warning chips
+**This is where AETHER comes in.**
 
-### ⊕ Conjunction Bullseye
-- B-plane visualization of close approach geometry
-- Risk rings at CRITICAL (0.5 km), WARNING (2 km), and SAFE thresholds
-- Per-debris distance indicators
+AETHER (Autonomous Constellation Manager) is a full-stack orbital intelligence and spacecraft operations platform designed to simulate, monitor, analyze, and manage satellite constellations in real time.
 
-### ⚡ Explainable AI Panel
-- **TCA Prediction**: Time of Closest Approach for next 24 hours
-- **Strategy Comparison**: Anti-gravity phasing vs Standard vs Max-ΔV
-- **Multi-objective Scoring**: Fuel efficiency × Safety × Uptime
-- **Anti-gravity Insight**: 80% fuel saving via transverse phasing burns
+It combines live orbital data, numerical physics simulation, spatial collision screening, predictive conjunction analysis, and autonomous maneuver planning into a unified operational environment.
 
-### ◈ Fleet Heatmap
-- Thermal risk matrix across the entire constellation
-- Identifies hotspot satellites and time windows
+Rather than simply showing where satellites are located, AETHER aims to answer three critical questions:
 
-### ▷ Maneuver Timeline
-- Gantt-style visualization of scheduled burns
-- EVASION → COOLDOWN → RECOVERY burn sequence display
+- **What is happening?** — Monitor spacecraft positions, orbital trajectories, and surrounding debris.
+- **What could happen next?** — Predict close approaches and identify potential collision threats.
+- **What should happen now?** — Evaluate and schedule suitable collision-avoidance maneuvers.
 
-### △ ΔV Cost Chart
-- Cumulative delta-v expenditure per satellite
-- Fuel remaining vs mission lifetime analysis
-
-### ⟁ Multi-Future Sim View
-- Parallel simulation branches for strategy comparison
-- Anti-gravity phasing vs alternative scenarios
+Our objective is to move from passive orbital monitoring toward intelligent, predictive, and increasingly autonomous space operations.
 
 ---
 
-## 🚀 Quick Start
+## 🚀 2. Core Capabilities
 
-### Option 1 — Docker (Recommended)
+AETHER integrates multiple computational and operational systems into one platform.
 
-```bash
-git clone https://github.com/Divyav19/nasaIITD.git
-cd nasaIITD
-docker compose up --build
-```
-
-Open → **http://localhost:8000**
-
----
-
-### Option 2 — Local Development
-
-#### Prerequisites
-- Python 3.11+
-- Node.js 20+
-- npm
-
-#### Backend
-
-```bash
-cd backend
-pip install -r requirements.txt
-python -m uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
-```
-
-- API Docs: http://localhost:8000/docs
-- Health Check: http://localhost:8000/health
-
-#### Frontend
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Open → **http://localhost:5173**
+| Capability                 | What It Does                                                                         | Technical Approach                                |
+| -------------------------- | ------------------------------------------------------------------------------------ | ------------------------------------------------- |
+| 🌐 Live Orbital Data       | Retrieves real orbital information for satellites and debris.                        | CelesTrak TLE ingestion                           |
+| 🪐 Orbital Physics Engine  | Propagates satellite trajectories while accounting for Earth's oblateness.           | J2-perturbed RK4 integration                      |
+| 🎯 Collision Detection     | Screens large orbital object populations for potentially dangerous close approaches. | KD-Tree spatial indexing                          |
+| 🛡️ Autonomous Evasion     | Plans collision-avoidance burns and recovery maneuvers.                              | Tsiolkovsky rocket equation and maneuver planning |
+| ⚡ Real-Time Dashboard      | Streams updated orbital and risk information to the frontend.                        | WebSocket communication                           |
+| 🧠 Explainable AI Insights | Provides predicted conjunction information and maneuver strategy assessments.        | TCA prediction and multi-strategy scoring         |
+| 🌡️ Fleet Risk Heatmap     | Visualizes orbital risk across the monitored constellation.                          | Fleet-level thermal risk visualization            |
 
 ---
 
-## 🌐 Cloud Deployment
+## 🧠 3. What Makes AETHER Different?
 
-### Frontend → Vercel
+AETHER is designed around a complete operational workflow rather than a standalone orbital visualization.
 
-```bash
-cd frontend
-npx vercel deploy --yes
-```
+### From tracking to decision-making
 
-Set environment variable in Vercel dashboard:
-```
-VITE_API_BASE = https://your-render-backend.onrender.com
-```
+**Traditional monitoring approach:**
 
-### Backend → Render.com
+Track satellite → Display position → Identify possible threat → Depend on manual analysis.
 
-1. Go to [render.com](https://render.com) → New Web Service
-2. Connect `Divyav19/nasaIITD`
-3. Set:
-   - **Runtime**: Python 3
-   - **Build**: `pip install -r backend/requirements.txt`
-   - **Start**: `python -m uvicorn backend.app.main:app --host 0.0.0.0 --port $PORT`
-   - **Instance**: Free
+**AETHER's approach:**
 
----
+Live orbital data → Physics-based propagation → Collision screening → Risk analysis → Maneuver planning → Continuous monitoring.
 
-## 📡 API Reference
+This integrated approach brings together the major stages of orbital safety management.
 
-### Health & Status
+### Key differentiators
 
-```http
-GET /health
-```
-```json
-{
-  "status": "OK",
-  "sim_time": "2026-06-24T12:00:00Z",
-  "satellites": 52,
-  "debris": 2000
-}
-```
+- **Physics-driven predictions:** Uses numerical orbital propagation instead of relying exclusively on static orbital positions.
+- **Scalable collision screening:** Uses KD-Tree spatial indexing to reduce the computational cost of searching large object populations.
+- **Proactive risk management:** Focuses on identifying potential conjunctions before they become critical.
+- **Autonomous maneuver planning:** Evaluates evasion and recovery strategies to support faster operational decisions.
+- **Explainable intelligence:** Provides reasoning-oriented insights rather than treating maneuver recommendations as unexplained outputs.
+- **Continuous situational awareness:** Uses real-time communication to keep the operational dashboard updated.
 
 ---
 
-### Simulation Control
+## 🪐 4. Orbital Intelligence Engine
 
-```http
-POST /api/simulate/step
-Content-Type: application/json
+At the heart of AETHER is its orbital computation and analysis pipeline.
 
-{ "step_seconds": 3600 }
-```
+### 4.1 Real-Time TLE Ingestion
 
-Dispatched to a thread pool — event loop never blocks. Returns:
-```json
-{
-  "status": "ok",
-  "new_timestamp": "2026-06-24T13:00:00Z",
-  "collisions_detected": 0,
-  "maneuvers_executed": 2,
-  "active_cdm_warnings": 5
-}
-```
+AETHER retrieves Two-Line Element (TLE) data from CelesTrak.
 
----
+TLEs contain orbital parameters used to describe the motion of Earth-orbiting objects.
 
-### Visualization Snapshot
+The system uses orbital information covering:
 
-```http
-GET /api/visualization/snapshot
-```
+- Iridium satellite constellation
+- NOAA satellites
+- Cosmos-2251 debris
+- International Space Station (ISS)
 
-Returns full mission state: satellite positions, debris, CDM warnings, burn schedules, and stats.
+This provides the orbital input required for subsequent simulation and analysis.
 
----
+### 4.2 J2-Perturbed RK4 Propagation
 
-### Telemetry Ingestion
+Orbital motion is influenced not only by Earth's gravitational attraction but also by the fact that Earth is not a perfect sphere.
 
-```http
-POST /api/telemetry
-```
+AETHER incorporates Earth's oblateness through the J2 perturbation model.
 
-Ingest external orbital state vectors into the live simulation engine.
+It uses the fourth-order Runge-Kutta (RK4) numerical integration method to propagate orbital states over time.
 
----
+This helps model orbital trajectories more realistically than a simplified two-body approximation.
 
-### Maneuver Scheduling
+### 4.3 KD-Tree Collision Detection
 
-```http
-POST /api/maneuver/schedule
-```
+Monitoring thousands of orbital objects creates a computational challenge.
 
-Queue operator-defined burn sequences with fuel validation.
+Checking every possible pair independently can become expensive as the object population grows.
 
----
+AETHER uses a KD-Tree spatial indexing approach to accelerate candidate-neighbor screening.
 
-### Explainable AI Insight
+The collision detection pipeline helps identify objects that may approach one another closely enough to require further conjunction analysis.
 
-```http
-GET /api/insight/{sat_id}
-```
+### 4.4 Autonomous Collision Avoidance
 
-Returns TCA predictions, risk assessment, strategy comparison, and anti-gravity phasing analysis.
+Identifying a potential collision is not enough. The system must also evaluate possible responses.
+
+AETHER incorporates maneuver-planning logic to schedule:
+
+- Collision-avoidance burns.
+- Fuel-aware maneuver calculations.
+- Post-maneuver orbital recovery.
+- Multi-strategy maneuver scoring.
+
+The Tsiolkovsky rocket equation provides the basis for calculating the relationship between velocity change and propellant requirements.
+
+The objective is to support safe and efficient maneuver planning while maintaining operational awareness of the spacecraft's orbital trajectory.
 
 ---
 
-### WebSocket Stream
+## ⚡ 5. Real-Time Mission Operations
 
-```
-ws://backend/api/ws/snapshot
-```
+AETHER uses WebSocket-based communication to deliver continuously updated information to its dashboard.
 
-Real-time push of full visualization snapshot at ~1 Hz with automatic reconnect.
+Instead of depending entirely on repeated manual refreshes, the frontend can receive live updates from the backend.
 
----
+This supports:
 
-## 📁 Project Structure
+- Updated satellite states.
+- Changing orbital positions.
+- Collision-risk information.
+- Maneuver-related updates.
+- Fleet-level situational awareness.
 
-```
-nasaIITD/
-├── 📄 Dockerfile                    # Full-stack Docker image
-├── 📄 docker-compose.yml            # Local orchestration
-├── 📄 render.yaml                   # Render.com deployment config
-├── 📁 docs/                         # README assets
-│   ├── banner.png
-│   └── architecture.png
-├── 📁 backend/
-│   ├── requirements.txt
-│   └── app/
-│       ├── main.py                  # FastAPI entrypoint
-│       ├── api/
-│       │   ├── telemetry.py         # POST /api/telemetry
-│       │   ├── simulate.py          # POST /api/simulate/step
-│       │   ├── visualization.py     # GET  /api/visualization/snapshot
-│       │   ├── maneuver.py          # POST /api/maneuver/schedule
-│       │   ├── insight.py           # GET  /api/insight/{sat_id}
-│       │   ├── ws_stream.py         # WS   /api/ws/snapshot
-│       │   └── admin.py             # POST /api/admin/refresh-tle
-│       ├── simulation/engine.py     # Central sim state manager
-│       ├── physics/
-│       │   ├── propagator.py        # RK4 + J2 integrator
-│       │   ├── maneuver.py          # Tsiolkovsky burn model
-│       │   ├── coordinates.py       # ECI ↔ LLA transforms
-│       │   └── constants.py         # Physical constants
-│       ├── conjunction/detector.py  # KD-Tree conjunction screening
-│       ├── scheduler/               # Maneuver validation & queuing
-│       └── data/                    # TLE fetcher + local cache
-└── 📁 frontend/
-    ├── vercel.json                  # Vercel deployment config
-    ├── vite.config.js
-    ├── package.json
-    └── src/
-        ├── App.jsx                  # Main UI shell
-        ├── components/
-        │   ├── GroundTrackMap.jsx   # Mercator orbital map
-        │   ├── ConjunctionBullseye.jsx
-        │   ├── FleetHeatmap.jsx
-        │   ├── ManeuverTimeline.jsx
-        │   ├── DVChart.jsx
-        │   ├── ExplainableAIPanel.jsx
-        │   └── MultiFutureSimView.jsx
-        ├── hooks/
-        │   ├── useVisualization.js  # WS primary + HTTP fallback
-        │   ├── useWebSocket.js      # WS with exponential backoff
-        │   └── useSimulation.js     # Sim step controls
-        └── lib/
-            ├── api.js               # REST client (VITE_API_BASE)
-            └── geoUtils.js          # Mercator projection helpers
-```
+The result is a more responsive environment for monitoring and understanding orbital activity.
 
 ---
 
-## 🔬 Physics Engine Details
+## 🧠 6. Explainable AI & Risk Intelligence
 
-### RK4 + J2 Propagator
+AETHER goes beyond displaying orbital information by incorporating intelligence into the decision-making workflow.
 
-The propagator models orbital motion with Earth's oblateness perturbation (J2 = 1.08263 × 10⁻³):
+Its explainable insights include:
 
+- **Time of Closest Approach (TCA):** Predicts when two monitored objects are expected to reach their closest separation.
+- **Multi-Strategy Scoring:** Evaluates different maneuver strategies using the system's scoring logic.
+- **Anti-Gravity Phasing:** Provides an additional maneuver strategy within the platform's planning framework.
+- **Risk Visualization:** Highlights potential threats and makes fleet-level risk easier to interpret.
+
+The goal is to make orbital analysis more understandable and to help translate complex orbital calculations into useful operational insights.
+
+---
+
+## 🌡️ 7. Fleet-Wide Risk Visualization
+
+Managing a constellation requires more than monitoring individual satellites.
+
+AETHER includes a fleet heatmap designed to provide a broader view of risk across the monitored orbital population.
+
+This helps operators understand where potential risks are concentrated and which parts of the constellation may require closer attention.
+
+By combining individual conjunction information with fleet-level visualization, AETHER provides both detailed and high-level operational awareness.
+
+---
+
+## 🏗️ 8. Technology Stack
+
+AETHER uses a modern full-stack architecture combining frontend visualization, backend computation, and real-time communication.
+
+| Layer                   | Technology   | Purpose                                   |
+| ----------------------- | ------------ | ----------------------------------------- |
+| Frontend                | React 19     | Interactive operational dashboard         |
+| Build Tool              | Vite 8       | Frontend development and build            |
+| Backend                 | Python 3.11+ | Orbital computation and application logic |
+| API Framework           | FastAPI      | Backend API services                      |
+| Real-Time Communication | WebSockets   | Live data streaming                       |
+| Numerical Integration   | RK4          | Orbital state propagation                 |
+| Spatial Indexing        | KD-Tree      | Efficient collision candidate screening   |
+| Orbital Data            | CelesTrak    | Satellite and debris TLE information      |
+| Deployment              | Vercel       | Frontend hosting                          |
+| Deployment              | Render       | Backend hosting                           |
+| Containerization        | Docker       | Container-ready deployment                |
+
+---
+
+## 🔄 9. System Workflow
+
+The AETHER operational pipeline connects orbital data acquisition with collision analysis and maneuver planning.
+
+```text
+           LIVE ORBITAL DATA
+              CelesTrak
+                  |
+                  ▼
+           TLE DATA INGESTION
+                  |
+                  ▼
+          ORBITAL STATE INITIALIZATION
+                  |
+                  ▼
+           J2-PERTURBED RK4
+           ORBITAL PROPAGATION
+                  |
+                  ▼
+          KD-TREE SPATIAL SCREENING
+                  |
+                  ▼
+          CONJUNCTION IDENTIFICATION
+                  |
+                  ▼
+          TCA AND RISK ANALYSIS
+                  |
+                  ▼
+         MANEUVER STRATEGY EVALUATION
+                  |
+                  ▼
+          AUTONOMOUS EVASION PLANNING
+                  |
+                  ▼
+          REAL-TIME DASHBOARD
+                  |
+                  ▼
+          CONTINUOUS MONITORING
 ```
-ẍ = -μ/r³ · x · [1 - (3J2·Re²/2r²)(5(z/r)² - 1)]
-ÿ = -μ/r³ · y · [1 - (3J2·Re²/2r²)(5(z/r)² - 1)]
-z̈ = -μ/r³ · z · [1 - (3J2·Re²/2r²)(5(z/r)² - 3)]
-```
 
-### KD-Tree Conjunction Detection
-
-- Phase 1: KD-Tree spatial pre-filter — 500 km search radius reduces N=2000 → ~5-30 candidates
-- Phase 2: Full RK4 propagation of candidates only
-- Phase 3: Early-exit on monotonic divergence
-- **Result**: O((N+M) log N) vs brute-force O(N·M·T)
-
-### Anti-Gravity Phasing
-
-Instead of large radial burns, AETHER uses tiny **2 m/s transverse ΔV** to shift orbital period by ~3 s/orbit. Over 1–2 orbits (~100 min), along-track drift accumulates sufficient separation for safe debris passage — **80% less fuel** than standard evasion.
+This workflow connects the complete process, from receiving orbital information to evaluating potential collision threats and planning responses.
 
 ---
 
-## 🛠️ Tech Stack
+## 🌍 10. Deployment
 
-| Layer | Technology |
-|---|---|
-| **Frontend Framework** | React 19 + Vite 8 |
-| **Styling** | Vanilla CSS with CSS Custom Properties |
-| **Backend Framework** | FastAPI 0.100+ |
-| **Physics** | NumPy + SciPy |
-| **Real-time** | WebSocket (native FastAPI) |
-| **Orbital Data** | CelesTrak TLE API |
-| **Containerization** | Docker + Docker Compose |
-| **Frontend Hosting** | Vercel |
-| **Backend Hosting** | Render.com |
+AETHER is deployed as a separate frontend and backend application.
 
----
+**Frontend — Vercel**
 
-## 🤝 Contributing
+[https://frontend-silk-one-18fssednq0.vercel.app](https://frontend-silk-one-18fssednq0.vercel.app)
 
-1. Fork the repo
-2. Create a feature branch: `git checkout -b feat/your-feature`
-3. Commit changes: `git commit -m "feat: add your feature"`
-4. Push: `git push origin feat/your-feature`
-5. Open a Pull Request
+**Backend — Render**
+
+[https://aether-acm-backend.onrender.com/docs](https://aether-acm-backend.onrender.com/docs)
+
+The frontend communicates with the backend through API endpoints and WebSocket connections.
+
+The backend provides the computation and orbital analysis services required by the application.
 
 ---
 
-## 📬 Contact
+## 🎯 11. Project Vision
 
-**Divya** — [@Divyav19](https://github.com/Divyav19)
+As humanity becomes increasingly dependent on satellites for communication, navigation, weather forecasting, scientific research, and Earth observation, orbital safety is becoming an increasingly important challenge.
 
-Project Link: [https://github.com/Divyav19/nasaIITD](https://github.com/Divyav19/nasaIITD)
+AETHER explores how orbital physics, efficient computation, predictive intelligence, and autonomous planning can work together to address this challenge.
+
+Our vision is to build a unified platform that makes spacecraft operations more intelligent, responsive, and scalable.
+
+**We don't just want to visualize space. We want to make space operations smarter.**
 
 ---
 
-<div align="center">
+## 👩‍💻 12. Project
 
-Made with 🛰️ for orbital safety
+**AETHER — Autonomous Constellation Manager**
 
-**⭐ Star this repo if AETHER helped you!**
+GitHub: [Divyav19/nasaIITD](https://github.com/Divyav19/nasaIITD)
 
-</div>
+Live Application: [Launch AETHER](https://frontend-silk-one-18fssednq0.vercel.app)
+
+Backend Documentation: [FastAPI Swagger UI](https://aether-acm-backend.onrender.com/docs)
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+\<p align="center">
+&#x20; \<b>🛰️ AETHER — Making Orbital Operations Intelligent, Predictive, and Autonomous.\</b>
+\</p>
